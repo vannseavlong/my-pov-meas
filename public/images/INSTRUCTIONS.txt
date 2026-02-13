@@ -1,0 +1,25 @@
+# 📸 ADD YOUR PHOTOS HERE!
+
+## Quick Start:
+
+1. Add 8 photos to this folder
+2. Name them: photo1.jpg, photo2.jpg, photo3.jpg, ... photo8.jpg
+3. Recommended size: 400x500px
+4. That's it! They'll appear automatically in the gallery
+
+## Photo Ideas:
+
+✨ First date photo
+💕 Favorite vacation together
+😊 A candid moment
+🎉 Special celebration
+🌅 Romantic sunset
+🎭 Silly/fun moment
+🏔️ Adventure photo
+💖 Beautiful portrait
+
+**Pro Tip**: Use a mix of portrait and landscape photos for visual variety!
+
+---
+
+Need help? Check the main README.md in the project root.
